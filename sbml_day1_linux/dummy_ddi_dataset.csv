@@ -1,0 +1,6 @@
+drug_a,drug_b,smiles_a,smiles_b,ddi_type
+Oxycodone,Atazanavir,O1C...,C1C...,26
+Cyclophosphamide,Belinostat,C1C...,O1C...,18
+Dexibuprofen,Sulindac,C1C...,C1C...,18
+Salicylic_acid,Cefixime,O1C...,C1C...,46
+Aspirin,Warfarin,C1C...,C1C...,26

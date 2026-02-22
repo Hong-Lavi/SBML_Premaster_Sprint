@@ -1,0 +1,5 @@
+cid,drug_name,smiles
+1,Acetaminophen,CC(=O)NC1=CC=C(O)C=C1
+2,Ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O
+3,Broken_Drug,CC(=O)N(C)C(C)C(((((Broken
+4,Caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C
